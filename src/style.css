@@ -1,0 +1,191 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  background-color: rgba(0, 0, 0, 0.8);
+  padding: 20px;
+  overflow: hidden;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  text-align: right;
+}
+
+.navbar ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.navbar ul li {
+  margin: 0 20px;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  font-size: 22px;
+  transition: color 0.3s ease;
+}
+
+.navbar ul li a:hover {
+  text-decoration: underline;
+  color: blue;
+}
+
+.box {
+  box-sizing: border-box;
+}
+
+.box1 {
+  position: absolute;
+  left: 850px;
+  top: 200px;
+  background-color: black;
+  opacity: 0.7;
+  color: white;
+  padding: 30px;
+  text-align: center;
+  width: 400px;
+  height: 160px;
+  margin-bottom: 10px;
+}
+
+.box2 {
+  position: absolute;
+  background-color: black;
+  opacity: 0.7;
+  color: white;
+  padding: 30px;
+  text-align: justify;
+  justify-content: center;
+  margin-bottom: 35px;
+  width: 400px;
+  height: 180px;
+  top: 380px;
+  left: 850px;
+}
+
+.box3 {
+  position: absolute;
+  background-color: black;
+  opacity: 0.7;
+  color: white;
+  padding: 30px;
+  padding-top: 10px;
+  font-size: 18px;
+  justify-content: center;
+  width: auto;
+  height: 50px;
+  top: 580px;
+  left: 950px;
+}
+
+.box3:hover {
+  color: white;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px; /* Adds space between grid items */
+  position: absolute;
+  top: 58%;
+  left: 56%;
+  transform: translate(-50%, -50%);
+  width: 60%;
+  max-width: 800px;
+}
+
+.menu-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  transition: transform 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+.menu-item:hover {
+  transform: scale(1.1);
+}
+
+.menu-img {
+  width: 60%;
+  height: auto;
+  display: block;
+  border:2px solid black;
+  border-radius: 10px;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 60%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.menu-item:hover .overlay {
+  opacity: 1;
+  box-shadow:7px 7px 5px grey;
+}
+
+.third {
+ /* margin: 0;*/
+  position: relative;
+}
+
+.container {
+  position: absolute;
+  top: 40%; /* Center vertically */
+  left: 50%; /* Center horizontally */
+  transform: translate(-50%, -50%); /* Adjust for exact centering */
+  background-color: #f4f4f4;
+  opacity: 0.8;
+  padding: 30px;
+  padding-bottom: 10px;
+  width: 400px; /* Fixed width for the container */
+  text-align: center; /* Center text inside the container */
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Center children horizontally */
+  border-radius: 15px; /* Rounded corners */
+  height: 400px;
+
+}
+
+.btn {
+  position:absolute;
+  top:50%;
+  left:43%;
+  margin-top: 20px; /* Add space between paragraphs and button */
+}
+/*.container {
+  width: 80%; /* Adjust for smaller screens */
+ /* max-width: 400px; /* Maximum width for larger screens */
+ /* position: absolute;*/
+/* General Reset */
+
+
+/* Container */
+.container {
+  position: absolute;
+  width: 100%;
+  height: 500px; /* Adjust height as needed */
+  overflow: hidden;
+}
