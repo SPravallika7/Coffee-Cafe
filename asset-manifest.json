@@ -1,0 +1,27 @@
+{
+  "files": {
+    "main.css": "/Coffee-Cafe/static/css/main.6aac72ad.css",
+    "main.js": "/Coffee-Cafe/static/js/main.df955f94.js",
+    "static/js/488.ce4b293f.chunk.js": "/Coffee-Cafe/static/js/488.ce4b293f.chunk.js",
+    "static/media/fontawesome-webfont.svg?v=4.7.0": "/Coffee-Cafe/static/media/fontawesome-webfont.c1e38fd9e0e74ba58f7a.svg",
+    "static/media/antique-cafe-bg-04.jpg": "/Coffee-Cafe/static/media/antique-cafe-bg-04.e25ee0d63298118f59ed.jpg",
+    "static/media/fontawesome-webfont.eot": "/Coffee-Cafe/static/media/fontawesome-webfont.8b43027f47b20503057d.eot",
+    "static/media/fontawesome-webfont.ttf?v=4.7.0": "/Coffee-Cafe/static/media/fontawesome-webfont.1e59d2330b4c6deb84b3.ttf",
+    "static/media/fontawesome-webfont.woff?v=4.7.0": "/Coffee-Cafe/static/media/fontawesome-webfont.f691f37e57f04c152e23.woff",
+    "static/media/fontawesome-webfont.woff2?v=4.7.0": "/Coffee-Cafe/static/media/fontawesome-webfont.20fd1704ea223900efa9.woff2",
+    "static/media/menu-item-4.jpg": "/Coffee-Cafe/static/media/menu-item-4.28c0484b4e3400c4ee76.jpg",
+    "static/media/menu-item-3.jpg": "/Coffee-Cafe/static/media/menu-item-3.f6f2ea73c916e544ba7d.jpg",
+    "static/media/menu-item-5.jpg": "/Coffee-Cafe/static/media/menu-item-5.ff410953b115858cd0c5.jpg",
+    "static/media/menu-item-6.jpg": "/Coffee-Cafe/static/media/menu-item-6.d6135a3bd34820fb08e6.jpg",
+    "static/media/menu-item-2.jpg": "/Coffee-Cafe/static/media/menu-item-2.57888bd7ad808b4c6cb1.jpg",
+    "static/media/menu-item-1.jpg": "/Coffee-Cafe/static/media/menu-item-1.c97eb3d44a0118c29658.jpg",
+    "index.html": "/Coffee-Cafe/index.html",
+    "main.6aac72ad.css.map": "/Coffee-Cafe/static/css/main.6aac72ad.css.map",
+    "main.df955f94.js.map": "/Coffee-Cafe/static/js/main.df955f94.js.map",
+    "488.ce4b293f.chunk.js.map": "/Coffee-Cafe/static/js/488.ce4b293f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6aac72ad.css",
+    "static/js/main.df955f94.js"
+  ]
+}
